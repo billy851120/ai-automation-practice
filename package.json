@@ -1,6 +1,7 @@
 {
   "name": "ai-automation-practice",
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "check": "node index.js"
   }
